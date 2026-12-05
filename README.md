@@ -54,7 +54,7 @@ O uso do **SQLite** aliado a um volume mapeado no `docker-compose.yml` (`./data:
 
 ### Passo 1: Clonar o repositório
 ```bash
-git clone <url-do-seu-repositorio>
+git clone https://github.com/MIK2500/sistema-recomendacao-fastapi.git
 cd sistema-recomendacao
 ```
 
